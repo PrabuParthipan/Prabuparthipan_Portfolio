@@ -35,8 +35,8 @@ function Projects() {
               isBlog={false}
               title="Amazonclone"
               description="An Amazon clone web application built with a simple interface that showcases a few products, providing core e-commerce features such as adding items to the cart, deleting items from the cart, and creating a user profile for a personalized shopping experience."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              ghLink="https://github.com/PrabuParthipan/Prabuparthipan_Portfolio.git"
+              demoLink="https://prabuparthipan-portfolio.vercel.app/"
             />
           </Col>
 
